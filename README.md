@@ -26,12 +26,5 @@
 ## 📈Coding Statistics
 <p align = "center">
   <img src="./profile-3d-contrib/profile-night-rainbow.svg") />
-  <!--START_SECTION:waka-->
-
-```txt
-No activity tracked
-```
-
-<!--END_SECTION:waka-->
 </p>
 
